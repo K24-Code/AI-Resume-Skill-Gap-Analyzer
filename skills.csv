@@ -1,0 +1,100 @@
+skill,category
+python,programming
+java,programming
+c++,programming
+sql,programming
+r,programming
+javascript,programming
+html,programming
+css,programming
+bash,programming
+scala,programming
+pandas,data_processing
+numpy,data_processing
+matplotlib,visualization
+seaborn,visualization
+plotly,visualization
+tableau,visualization
+power bi,visualization
+excel,data_processing
+scikit-learn,machine_learning
+tensorflow,machine_learning
+keras,machine_learning
+pytorch,machine_learning
+xgboost,machine_learning
+lightgbm,machine_learning
+machine learning,machine_learning
+deep learning,machine_learning
+natural language processing,nlp
+nlp,nlp
+spacy,nlp
+nltk,nlp
+sentence transformers,nlp
+transformers,nlp
+huggingface,nlp
+computer vision,machine_learning
+opencv,machine_learning
+regression,machine_learning
+classification,machine_learning
+clustering,machine_learning
+feature engineering,machine_learning
+model deployment,machine_learning
+streamlit,web_framework
+flask,web_framework
+django,web_framework
+fastapi,web_framework
+rest api,web_framework
+git,tools
+github,tools
+docker,tools
+kubernetes,tools
+aws,cloud
+azure,cloud
+gcp,cloud
+linux,tools
+jira,tools
+agile,soft_skill
+scrum,soft_skill
+communication,soft_skill
+teamwork,soft_skill
+leadership,soft_skill
+problem solving,soft_skill
+critical thinking,soft_skill
+time management,soft_skill
+data analysis,data_processing
+data visualization,visualization
+data cleaning,data_processing
+statistics,data_science
+probability,data_science
+a/b testing,data_science
+etl,data_engineering
+data pipeline,data_engineering
+spark,data_engineering
+hadoop,data_engineering
+airflow,data_engineering
+mysql,database
+postgresql,database
+mongodb,database
+database management,database
+data structures,programming
+algorithms,programming
+object oriented programming,programming
+unit testing,programming
+ci/cd,tools
+version control,tools
+jupyter notebook,tools
+vs code,tools
+cosine similarity,machine_learning
+tf-idf,machine_learning
+word embeddings,nlp
+text classification,nlp
+sentiment analysis,nlp
+named entity recognition,nlp
+tokenization,nlp
+web scraping,programming
+selenium,programming
+beautifulsoup,programming
+matlab,programming
+power automate,tools
+project management,soft_skill
+public speaking,soft_skill
